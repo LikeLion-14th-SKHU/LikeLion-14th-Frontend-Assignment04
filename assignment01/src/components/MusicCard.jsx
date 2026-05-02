@@ -1,5 +1,6 @@
 import { FaBackward, FaForward, FaPauseCircle } from "react-icons/fa";
 import { FaRepeat, FaShuffle } from "react-icons/fa6";
+import './font.css';
 
 export default function MusicCard({ id, image, music, artist }) {
     return (
@@ -24,6 +25,7 @@ export default function MusicCard({ id, image, music, artist }) {
                 marginLeft: '20px',
                 display: 'flex',
                 flexDirection: 'column',
+                fontFamily: '"Paperozi"',
             }}>
                 <h3 style={{
                     margin: '5px',

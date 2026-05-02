@@ -1,5 +1,6 @@
 import { FaStar } from "react-icons/fa";
 import { BiSolidQuoteAltLeft, BiSolidQuoteAltRight } from "react-icons/bi";
+import './font.css';
 
 export default function NovelCard({ id, image, novel, author, rating, excerpt }) {
     return (
@@ -23,6 +24,7 @@ export default function NovelCard({ id, image, novel, author, rating, excerpt })
             }} src={image} />
             <div style={{
                 marginLeft: '30px',
+                fontFamily: '"Pretendard"',
             }}>
                 <h2 style={{
                     margin: '5px',
@@ -38,13 +40,14 @@ export default function NovelCard({ id, image, novel, author, rating, excerpt })
                     <span>{rating}</span>
                 </div>
                 <div style={{
-                    margin: '15px 0',
+                    margin: '20px auto',
                     width: '220px',
                     height: '80px',
-                    // border: '0.5px dashed grey',
                     boxSizing: 'border-box',
                     fontSize: '13px',
                     whiteSpace: 'pre-line',
+                    fontFamily: '"JoseonGulim"',
+                    lineHeight: '18px',
                 }}>
                     <BiSolidQuoteAltLeft /> {excerpt} <BiSolidQuoteAltRight />
                 </div>

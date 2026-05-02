@@ -1,9 +1,8 @@
 import Header from './components/Header';
 import MusicCard from './components/MusicCard';
 import NovelCard from './components/NovelCard';
+import './components/font.css';
 
-import { MdMenuBook } from "react-icons/md";
-import { BsFillMusicPlayerFill } from "react-icons/bs";
 
 function App() {
   const musicList = [
@@ -32,7 +31,9 @@ function App() {
           textAlign: 'center',
           margin: '50px 0',
           color: '#323042',
-        }}><MdMenuBook /> Novels</h1>
+          fontFamily: '"Bebas Neue"',
+          fontSize: '40px',
+        }}>Novels</h1>
         {/* 책 */}
         <div style={{
           display: 'flex',
@@ -54,7 +55,9 @@ function App() {
           textAlign: 'center',
           margin: '50px 0',
           color: '#323042',
-        }}><BsFillMusicPlayerFill /> Musics</h1>
+          fontFamily: '"Bebas Neue"',
+          fontSize: '40px',
+        }}>Musics</h1>
         {/* 음악 */}
         <div style={{
           display: 'flex',
@@ -71,7 +74,7 @@ function App() {
           )}
         </div>
       </main>
-    </div>
+    </div >
   )
 }
 
