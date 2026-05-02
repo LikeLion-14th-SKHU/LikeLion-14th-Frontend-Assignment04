@@ -1,5 +1,6 @@
 import Header from './components/Header.jsx';
 import MusicCard from './components/MusicCard.jsx';
+import Footer from './components/Footer.jsx';
 
 function App() {
   const musicList = [
@@ -36,13 +37,14 @@ function App() {
       title: "BIG VOID",
       artist: "실리카겔",
       cover: "/images/bigvoid.png"
-    }];
+    }
+  ];
 
   return (
     <div>
       <Header />
 
-      <div style={{ display: 'flex'}}>
+      <div style={{ display: 'flex' }}>
         {musicList.map((music) => (
           <MusicCard 
             key={music.id}
@@ -52,6 +54,8 @@ function App() {
             />
         ))}
       </div>
+
+      <Footer />
     </div>
   );
 }

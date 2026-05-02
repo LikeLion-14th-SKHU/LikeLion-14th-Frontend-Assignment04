@@ -5,7 +5,7 @@ function MusicCard({ title, artist, cover }) {
         padding: '16px',
         borderRadius: '20px',
         backgroundColor: 'rgb(222, 239, 212)',
-        boxShadow: '0 4px 12px rgba(0, 0, 0, 0.12)',
+        boxShadow: '0 4px 12px rgba(0, 0, 0, 0.1)',
         margin: '16px'
       }}>
         <img src={cover} alt={title} style={{
