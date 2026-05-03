@@ -2,10 +2,9 @@ import { FaBackward, FaForward, FaPauseCircle } from "react-icons/fa";
 import { FaRepeat, FaShuffle } from "react-icons/fa6";
 import './font.css';
 
-export default function MusicCard({ id, image, music, artist }) {
+export default function MusicCard({ image, music, artist }) {
     return (
         <div style={{
-            // border: '1px solid black',
             background: 'white',
             display: 'flex',
             padding: '30px',

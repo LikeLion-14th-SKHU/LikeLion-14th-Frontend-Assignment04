@@ -2,10 +2,9 @@ import { FaStar } from "react-icons/fa";
 import { BiSolidQuoteAltLeft, BiSolidQuoteAltRight } from "react-icons/bi";
 import './font.css';
 
-export default function NovelCard({ id, image, novel, author, rating, excerpt }) {
+export default function NovelCard({ image, novel, author, rating, excerpt }) {
     return (
         <div style={{
-            // border: '1px solid black',
             background: 'white',
             display: 'flex',
             padding: '25px',
@@ -20,7 +19,6 @@ export default function NovelCard({ id, image, novel, author, rating, excerpt })
                 width: '130px',
                 height: '200px',
                 boxShadow: '0 4px 10px grey',
-                // objectFit: 'contain',
             }} src={image} />
             <div style={{
                 marginLeft: '30px',
